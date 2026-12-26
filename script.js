@@ -27,6 +27,17 @@ factory:{kicker:'Manufacturing Automation',title:'Jogger · Styllo · Winheals',
 raco:{kicker:'Transportation / Billing · Saudi Arabia',title:'RACO Transport',summary:'Student management and transportation billing software with individual fee management, parent-facing payment workflows and ZATCA-related integration.',points:['Student management','Individual billing','Parent payment workflows','Transportation operations','ZATCA-related integration'],tech:'Flutter · Node.js · React · Firebase',links:[['Website','https://racotransport.com/'],['iOS','https://apps.apple.com/in/app/raco-transport/id6753672763']]},
 zaap:{kicker:'Food Delivery · Pattaya, Thailand',title:'Zaap.life / FoodZap',summary:'Food ordering and delivery platform where I worked on Node.js backend services and Flutter-based frontend workflows.',points:['Backend API development','Business logic','Food ordering workflows','Flutter frontend development','Backend/mobile integration'],tech:'Node.js · Flutter · Firebase',links:[['Website','https://zaap.life/']]},
 tcs:{kicker:'Engineering / MEP · Dubai, UAE',title:'TCS Building Energy Efficiency Services',summary:'Internal engineering operations system for managing employees, engineers, work assignments, field activities, projects and engineering data.',points:['Employee & engineer management','Work assignment','Field activity tracking','Engineering data management','Operational workflow digitization'],links:[['Website','https://tcstech.me/']]},
+salesx: {
+  kicker: 'AI Sales Training · Virtual Captains',
+  title: 'SalesX',
+  summary: 'SalesX uses OpenAI and ElevenLabs to simulate buyer conversations. Learners can try different sales scenarios and use the feedback to decide what to work on in their next practice session.',
+  points: ['Simulated sales calls', 'Objection handling', 'Feedback on pitch clarity and voice delivery', 'Practice with pricing conversations'],
+  tech: 'OpenAI · ElevenLabs',
+  links: [
+    ['Open SalesX', 'https://app.salesx.virtualcaptains.com/'],
+    ['Virtual Captains', 'https://www.virtualcaptains.com/']
+  ]
+},
 ai:{kicker:'AI / Analytics / Data Integration · Ongoing',title:'AI Analytics Integration Platform',summary:'A plugin-style analytics system designed to connect external APIs or datasets, synchronize business information and support centralized analytics, reporting and AI-assisted insights.',points:['API & dataset integration','Automated synchronization','Sales / business analytics','Centralized data management','Workflow orchestration & automation'],tech:'AI Integrations · API Sync · Analytics · Automation'},
 pink:{kicker:'Jewellery Manufacturing',title:'PinkCarot',summary:'Business automation for a gold manufacturing operation, digitizing order taking, order management, distribution and internal workflows.',points:['Order taking','Order management','Distribution workflows','Internal operations','Web-based management']},
 stock:{kicker:'Inventory Management',title:'Stock AI',summary:'Inventory and business operations system supporting product management, sales, purchases, stock movements and transaction tracking.',points:['Inventory management','Sales','Purchases','Stock in / out','Transaction records']},

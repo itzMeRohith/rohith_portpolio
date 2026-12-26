@@ -124,3 +124,22 @@
     padding-inline: 10px;
   }
 }
+
+.case-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.case-actions .case-open {
+  margin: 0;
+  padding: 0;
+}
+
+.case-actions a {
+  color: var(--accent);
+  font-weight: 800;
+}
